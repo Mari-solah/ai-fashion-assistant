@@ -1,0 +1,14 @@
+# Секреты
+.env
+.env.local
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# мусор
+.DS_Store
+*.log
