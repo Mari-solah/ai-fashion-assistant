@@ -25,6 +25,7 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:8000",
         "https://ai-fashion-assistant-frontend.vercel.app",
+        "https://ai-fashion-assistant-frontend-git-main-marsytv2021-4127.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
