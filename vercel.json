@@ -2,7 +2,7 @@
   "services": {
     "my_backend": {
       "root": "backend/",
-      "entrypoint": "app:app"
+      "entrypoint": "backend.app:app"
     },
     "my_frontend": {
       "root": "frontend/"
